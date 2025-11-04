@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Posts on Just do it!</title>
+    <link>https://xujunran.github.io/posts/</link>
+    <description>Recent content in Posts on Just do it!</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 04 Nov 2025 20:46:12 +0800</lastBuildDate>
+    <atom:link href="https://xujunran.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>哎哟，不错哦</title>
+      <link>https://xujunran.github.io/posts/my-first-post/</link>
+      <pubDate>Tue, 04 Nov 2025 20:46:12 +0800</pubDate>
+      <guid>https://xujunran.github.io/posts/my-first-post/</guid>
+      <description>&lt;p&gt;&lt;img src=&#34;https://xujunran.github.io/images/01.svg&#34; alt=&#34;engine start&#34;&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;简介&#34;&gt;简介&lt;/h2&gt;&#xA;&lt;p&gt;Hello, world!&lt;/p&gt;&#xA;&lt;p&gt;这很&lt;strong&gt;重要！&lt;/strong&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
